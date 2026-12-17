@@ -19,6 +19,12 @@
         </activity>
 
         <meta-data
+            android:name="driver_lib"
+            android:value="libvulkan_panvk_shim.so" />
+        <meta-data
+            android:name="driver_gpu"
+            android:value="mali" />
+        <meta-data
             android:name="fclPlugin"
             android:value="true" />
         <meta-data
